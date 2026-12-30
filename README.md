@@ -6,7 +6,7 @@
 
 # Perigee
 
-[![CI](https://github.com/zainkhan20078-spec/perigee-orbital-lockscreen/actions/workflows/ci.yml/badge.svg)](https://github.com/zainkhan20078-spec/perigee-orbital-lockscreen/actions/workflows/ci.yml)
+[![CI](https://github.com/zainkhan20078-spec/perigee/actions/workflows/ci.yml/badge.svg)](https://github.com/zainkhan20078-spec/perigee/actions/workflows/ci.yml)
 
 A countdown lock screen in your browser. One trip around an ellipse runs from your start date to your deadline, and the deadline is perigee, the point closest to the planet. The shaded area shows exactly the share of time you have used, and the craft speeds up as the deadline nears.
 
@@ -31,7 +31,7 @@ To place the craft, [`src/orbit.js`](src/orbit.js) solves Kepler's equation, `M 
 ## Use it
 
 ```bash
-git clone https://github.com/zainkhan20078-spec/perigee-orbital-lockscreen.git
+git clone https://github.com/zainkhan20078-spec/perigee.git
 ```
 
 Open `index.html` in a browser. There is nothing to install or build.
