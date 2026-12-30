@@ -40,6 +40,8 @@ git clone https://github.com/zainkhan20078-spec/perigee.git
 
 Then open `index.html` in a browser. There is nothing to install or build.
 
+The [user guide](docs/guide.md) explains every part of the screen.
+
 - **Set a deadline** with a name, date and time. It is saved in your browser.
 - **Drag** the craft, or anywhere on the orbit, to preview another moment.
 - **Click a milestone** in the list to move the preview there.
