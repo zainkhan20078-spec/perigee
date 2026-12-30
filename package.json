@@ -1,0 +1,13 @@
+{
+  "name": "perigee",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A countdown lock screen that draws your deadline as an orbit.",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  }
+}
