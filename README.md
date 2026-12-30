@@ -10,6 +10,8 @@
 
 A countdown lock screen in your browser. One trip around an ellipse runs from your start date to your deadline, and the deadline is perigee, the point closest to the planet. The shaded area shows exactly the share of time you have used, and the craft speeds up as the deadline nears.
 
+**[Try it in your browser](https://zainkhan20078-spec.github.io/perigee/)**
+
 <p align="center">
   <a href="docs/media/demo.mp4"><img src="docs/media/demo.gif" width="900" alt="Animated demo of Perigee. Select to watch the MP4 version."></a>
 </p>
@@ -30,11 +32,13 @@ To place the craft, [`src/orbit.js`](src/orbit.js) solves Kepler's equation, `M 
 
 ## Use it
 
+Open the [live version](https://zainkhan20078-spec.github.io/perigee/), or run your own copy:
+
 ```bash
 git clone https://github.com/zainkhan20078-spec/perigee.git
 ```
 
-Open `index.html` in a browser. There is nothing to install or build.
+Then open `index.html` in a browser. There is nothing to install or build.
 
 - **Set a deadline** with a name, date and time. It is saved in your browser.
 - **Drag** the craft, or anywhere on the orbit, to preview another moment.
